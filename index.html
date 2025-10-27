@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOODIFY - Premium Hoodies for Every Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>HOODIFY</h1>
+            </div>
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link" onclick="navigateToHome(event)">Home</a>
+                <a href="#shop" class="nav-link" onclick="navigateToShop(event)">Shop</a>
+                <a href="#about" class="nav-link" onclick="navigateToAbout(event)">About Us</a>
+                <a href="#contact" class="nav-link" onclick="navigateToContact(event)">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu">
+                    <span class="line line1"></span>
+                    <span class="line line2"></span>
+                    <span class="line line3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2 class="hero-title">Elevate Your Streetwear Game</h2>
+            <p class="hero-subtitle">Discover our collection of premium hoodies crafted for comfort and style</p>
+            <button class="btn btn--primary btn--lg" onclick="document.getElementById('shop').scrollIntoView({behavior: 'smooth'})">
+                Shop Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Shop View -->
+    <div id="mainShopView">
+    
+    <!-- Products Section -->
+    <section class="products-section" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Collection</h2>
+                <p>Premium hoodies for every style</p>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    </div>
+    <!-- End Main Shop View -->
+
+    <!-- About Us Page -->
+    <div id="aboutPage" class="about-page" style="display: none;">
+        <!-- Hero Section -->
+        <section class="about-hero">
+            <div class="about-hero-content">
+                <h1 class="about-hero-title">About HOODIFY</h1>
+                <p class="about-hero-subtitle">Premium Hoodies for Every Style</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <!-- Brand Story Section -->
+            <section class="about-section">
+                <h2 class="about-section-title">Our Story</h2>
+                <div class="about-story-content">
+                    <p>HOODIFY was born from a simple belief: everyone deserves comfortable, stylish, and affordable clothing that makes them feel confident. Founded in 2020 by a group of fashion enthusiasts and streetwear lovers, we set out to create the perfect hoodie – one that combines premium quality with accessible pricing.</p>
+                    <p>What started as a small venture in Bangalore has grown into a beloved brand serving customers across India. We've stayed true to our roots: creating hoodies that feel as good as they look, using sustainable materials and ethical manufacturing practices.</p>
+                    <p>Today, HOODIFY continues to grow, but our mission remains unchanged – to deliver exceptional hoodies that elevate your everyday style without breaking the bank.</p>
+                </div>
+            </section>
+
+            <!-- Mission & Values Section -->
+            <section class="about-section">
+                <h2 class="about-section-title">Our Mission</h2>
+                <p class="about-mission-statement">To provide premium quality hoodies that combine comfort, style, and sustainability, making fashion accessible to everyone while maintaining ethical practices throughout our supply chain.</p>
+                
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">⭐</div>
+                        <h3 class="value-title">Premium Quality</h3>
+                        <p class="value-description">We use only the finest materials and craftsmanship</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🌱</div>
+                        <h3 class="value-title">Sustainability</h3>
+                        <p class="value-description">Eco-friendly materials and ethical manufacturing</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">💰</div>
+                        <h3 class="value-title">Affordability</h3>
+                        <p class="value-description">Fair prices without compromising on quality</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">❤️</div>
+                        <h3 class="value-title">Customer First</h3>
+                        <p class="value-description">Your satisfaction is our top priority</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why Choose Us Section -->
+            <section class="about-section">
+                <h2 class="about-section-title">Why Choose HOODIFY?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">✓</div>
+                        <h3 class="feature-title">Premium Materials</h3>
+                        <p class="feature-description">High-quality cotton blends for maximum comfort</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✓</div>
+                        <h3 class="feature-title">Ethical Manufacturing</h3>
+                        <p class="feature-description">Fair trade practices and worker welfare</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✓</div>
+                        <h3 class="feature-title">Free Shipping</h3>
+                        <p class="feature-description">On orders over ₹100</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✓</div>
+                        <h3 class="feature-title">Easy Returns</h3>
+                        <p class="feature-description">30-day hassle-free return policy</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="about-cta">
+                <h2>Ready to Upgrade Your Wardrobe?</h2>
+                <button class="btn btn--primary btn--lg" onclick="navigateToShop(event)">Shop Our Collection</button>
+            </section>
+        </div>
+    </div>
+    <!-- End About Us Page -->
+
+    <!-- Contact Us Page -->
+    <div id="contactPage" class="contact-page" style="display: none;">
+        <div class="container">
+            <div class="contact-header">
+                <h1>Get in Touch</h1>
+                <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+
+            <div class="contact-container">
+                <!-- Contact Form Column -->
+                <div class="contact-form-column">
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="contactName">Name *</label>
+                            <input type="text" id="contactName" class="form-control" required>
+                            <span class="error-message" id="contactNameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="contactEmail">Email *</label>
+                            <input type="email" id="contactEmail" class="form-control" required>
+                            <span class="error-message" id="contactEmailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="contactPhone">Phone (optional)</label>
+                            <input type="tel" id="contactPhone" class="form-control" placeholder="+91-9876543210">
+                            <span class="error-message" id="contactPhoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="contactSubject">Subject *</label>
+                            <select id="contactSubject" class="form-control" required>
+                                <option value="">Select a subject</option>
+                                <option value="General Inquiry">General Inquiry</option>
+                                <option value="Order Support">Order Support</option>
+                                <option value="Product Question">Product Question</option>
+                                <option value="Feedback">Feedback</option>
+                                <option value="Partnership">Partnership</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="error-message" id="contactSubjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" class="form-control" rows="6" required></textarea>
+                            <div class="character-counter">
+                                <span id="charCount">0</span>/500 characters
+                            </div>
+                            <span class="error-message" id="contactMessageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--full-width" id="contactSubmitBtn" disabled>
+                            <span id="submitBtnText">Send Message</span>
+                            <span id="submitBtnLoading" style="display: none;">Sending...</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info Column -->
+                <div class="contact-info-column">
+                    <div class="contact-info-card">
+                        <h3>Contact Information</h3>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Email</strong>
+                                <p><a href="mailto:support@hoodify.com">support@hoodify.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Phone</strong>
+                                <p><a href="tel:+911800123456">+91-1800-123-4567</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Address</strong>
+                                <p>HOODIFY Store<br>123 Fashion Street<br>Bangalore, Karnataka 560001<br>India</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Business Hours</strong>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <strong>Follow Us</strong>
+                            <div class="social-icons">
+                                <a href="#" target="_blank" aria-label="Facebook">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" target="_blank" aria-label="Instagram">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" target="_blank" aria-label="Twitter">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" target="_blank" aria-label="LinkedIn">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                        <rect x="2" y="9" width="4" height="12"></rect>
+                                        <circle cx="4" cy="4" r="2"></circle>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Contact Us Page -->
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-success-icon">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+            </div>
+            <h2>Message Sent Successfully!</h2>
+            <p id="successModalMessage">Thank you for contacting us! We've received your message and will get back to you within 24 hours.</p>
+            <button class="btn btn--primary" onclick="closeSuccessModal()">Close</button>
+        </div>
+    </div>
+    <!-- End Success Modal -->
+
+    <!-- Product Detail View -->
+    <div id="productDetailView" style="display: none;">
+        <section class="product-detail-section">
+            <div class="container">
+                <nav class="breadcrumb">
+                    <a href="#" onclick="backToShop(); return false;">Home</a>
+                    <span class="breadcrumb-separator">›</span>
+                    <a href="#" onclick="backToShop(); return false;">Shop</a>
+                    <span class="breadcrumb-separator">›</span>
+                    <span id="productBreadcrumb">Product</span>
+                </nav>
+                
+                <div class="product-detail-container">
+                    <div class="product-gallery">
+                        <div class="main-image-container">
+                            <img id="mainProductImage" src="" alt="Product" class="main-product-image">
+                        </div>
+                        <div class="thumbnail-container" id="thumbnailContainer">
+                            <!-- Thumbnails will be inserted here -->
+                        </div>
+                    </div>
+                    
+                    <div class="product-detail-info">
+                        <h1 id="detailProductName" class="detail-product-name"></h1>
+                        <div id="detailProductColor" class="detail-product-color"></div>
+                        <div id="detailProductPrice" class="detail-product-price"></div>
+                        <p id="detailProductDescription" class="detail-product-description"></p>
+                        
+                        <div class="product-options">
+                            <div class="option-group">
+                                <label class="option-label">Size</label>
+                                <div class="size-options" id="detailSizeOptions">
+                                    <!-- Size options will be inserted here -->
+                                </div>
+                            </div>
+                            
+                            <div class="option-group">
+                                <label class="option-label">Quantity</label>
+                                <div class="quantity-selector">
+                                    <button class="qty-btn" onclick="changeDetailQuantity(-1)">−</button>
+                                    <input type="number" id="detailQuantity" value="1" min="1" max="10" readonly>
+                                    <button class="qty-btn" onclick="changeDetailQuantity(1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn--primary btn--lg btn--full-width" onclick="addDetailToCart()" style="margin-bottom: 16px;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                            Add to Cart
+                        </button>
+                        <button class="btn btn--secondary btn--full-width" onclick="backToShop()">← Back to Shop</button>
+                        
+                        <div class="product-specifications">
+                            <h3>Specifications</h3>
+                            <div class="spec-item">
+                                <span class="spec-label">Material:</span>
+                                <span id="detailMaterial" class="spec-value"></span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Care Instructions:</span>
+                                <span id="detailCare" class="spec-value"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- End Product Detail View -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>HOODIFY</h3>
+                    <p>Premium Hoodies for Every Style</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about" target="_blank">About</a></li>
+                        <li><a href="#contact" target="_blank">Contact</a></li>
+                        <li><a href="#faq" target="_blank">FAQ</a></li>
+                        <li><a href="#shipping" target="_blank">Shipping Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" target="_blank" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" target="_blank" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" target="_blank" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HOODIFY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Checkout Page -->
+    <div class="checkout-page" id="checkoutPage">
+        <header class="minimal-header">
+            <div class="minimal-header-container">
+                <div class="logo">
+                    <h1>HOODIFY</h1>
+                </div>
+            </div>
+        </header>
+
+        <div class="progress-indicator">
+            <div class="progress-step completed">
+                <div class="step-circle">✓</div>
+                <div class="step-label">Cart</div>
+            </div>
+            <div class="progress-line completed"></div>
+            <div class="progress-step active">
+                <div class="step-circle">2</div>
+                <div class="step-label">Checkout</div>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-step">
+                <div class="step-circle">3</div>
+                <div class="step-label">Payment</div>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-step">
+                <div class="step-circle">4</div>
+                <div class="step-label">Confirmation</div>
+            </div>
+        </div>
+
+        <div class="checkout-container">
+            <div class="checkout-form-column">
+                <form id="checkoutForm" class="checkout-form">
+                    <!-- Contact Information -->
+                    <div class="form-section">
+                        <h2 class="section-title">Contact Information</h2>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email Address *</label>
+                            <input type="email" id="email" class="form-control" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="createAccount">
+                            <label for="createAccount">Create account for faster checkout next time</label>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Address -->
+                    <div class="form-section">
+                        <h2 class="section-title">Shipping Address</h2>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="firstName">First Name *</label>
+                                <input type="text" id="firstName" class="form-control" required>
+                                <span class="error-message" id="firstNameError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" class="form-control" required>
+                                <span class="error-message" id="lastNameError"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="address1">Address Line 1 *</label>
+                            <input type="text" id="address1" class="form-control" required>
+                            <span class="error-message" id="address1Error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="address2">Address Line 2</label>
+                            <input type="text" id="address2" class="form-control">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="city">City *</label>
+                                <input type="text" id="city" class="form-control" required>
+                                <span class="error-message" id="cityError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="state">State/Province *</label>
+                                <select id="state" class="form-control" required>
+                                    <option value="">Select state</option>
+                                </select>
+                                <span class="error-message" id="stateError"></span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="postalCode">Postal/ZIP Code *</label>
+                                <input type="text" id="postalCode" class="form-control" required>
+                                <span class="error-message" id="postalCodeError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="country">Country *</label>
+                                <select id="country" class="form-control" required>
+                                    <option value="">Select country</option>
+                                </select>
+                                <span class="error-message" id="countryError"></span>
+                            </div>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="saveAddress">
+                            <label for="saveAddress">Save address for future purchases</label>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Method -->
+                    <div class="form-section">
+                        <h2 class="section-title">Shipping Method</h2>
+                        <div class="shipping-methods" id="shippingMethods">
+                            <!-- Shipping methods will be dynamically inserted -->
+                        </div>
+                    </div>
+
+                    <!-- Billing Address -->
+                    <div class="form-section">
+                        <h2 class="section-title">Billing Address</h2>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="sameAsShipping" checked>
+                            <label for="sameAsShipping">Same as shipping address</label>
+                        </div>
+                        <div id="billingAddressFields" style="display: none;">
+                            <!-- Same fields as shipping address -->
+                        </div>
+                    </div>
+
+                    <!-- Terms and Actions -->
+                    <div class="form-section">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="agreeTerms" required>
+                            <label for="agreeTerms">I agree to the <a href="#" target="_blank">Terms &amp; Conditions</a> *</label>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn--secondary" onclick="returnToCart()">← Return to Cart</button>
+                            <button type="submit" class="btn btn--primary btn--lg" id="continueToPaymentBtn" disabled>Continue to Payment →</button>
+                        </div>
+                        <p class="security-text">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+                            </svg>
+                            Secure checkout • Your information is protected
+                        </p>
+                    </div>
+                </form>
+            </div>
+
+            <div class="checkout-summary-column">
+                <div class="order-summary sticky-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-items" id="checkoutSummaryItems">
+                        <!-- Cart items will be displayed here -->
+                    </div>
+                    <div class="promo-code-section">
+                        <input type="text" id="promoCode" class="form-control" placeholder="Promo code">
+                        <button type="button" class="btn btn--secondary" onclick="applyPromoCode()">Apply</button>
+                    </div>
+                    <div class="summary-totals">
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="checkoutSubtotal">₹0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span id="checkoutShipping">₹0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax (10%):</span>
+                            <span id="checkoutTax">₹0.00</span>
+                        </div>
+                        <div class="summary-row" id="discountRow" style="display: none;">
+                            <span>Discount:</span>
+                            <span id="checkoutDiscount" style="color: var(--color-success);">-₹0.00</span>
+                        </div>
+                        <div class="summary-row summary-total">
+                            <span>Total:</span>
+                            <span id="checkoutTotal">₹0.00</span>
+                        </div>
+                    </div>
+                    <div class="trust-badges">
+                        <div class="badge-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+                            </svg>
+                            <span>Secure Checkout</span>
+                        </div>
+                        <div class="badge-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                            </svg>
+                            <span>Easy Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Gateway Page -->
+    <div class="payment-page" id="paymentPage">
+        <header class="minimal-header">
+            <div class="minimal-header-container">
+                <div class="logo">
+                    <h1>HOODIFY</h1>
+                </div>
+            </div>
+        </header>
+
+        <div class="progress-indicator">
+            <div class="progress-step completed">
+                <div class="step-circle">✓</div>
+                <div class="step-label">Cart</div>
+            </div>
+            <div class="progress-line completed"></div>
+            <div class="progress-step completed">
+                <div class="step-circle">✓</div>
+                <div class="step-label">Checkout</div>
+            </div>
+            <div class="progress-line completed"></div>
+            <div class="progress-step active">
+                <div class="step-circle">3</div>
+                <div class="step-label">Payment</div>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-step">
+                <div class="step-circle">4</div>
+                <div class="step-label">Confirmation</div>
+            </div>
+        </div>
+
+        <div class="checkout-container">
+            <div class="checkout-form-column">
+                <div class="payment-form">
+                    <!-- Payment Method Selection -->
+                    <div class="form-section">
+                        <h2 class="section-title">Select Payment Method</h2>
+                        <div class="payment-methods" id="paymentMethods">
+                            <!-- Payment methods will be dynamically inserted -->
+                        </div>
+                    </div>
+
+                    <!-- Card Payment Form -->
+                    <div class="payment-form-content" id="cardPaymentForm" style="display: none;">
+                        <h3 class="form-subtitle">Card Details</h3>
+                        <div class="form-group">
+                            <label class="form-label" for="cardNumber">Card Number *</label>
+                            <input type="text" id="cardNumber" class="form-control" maxlength="19" placeholder="1234 5678 9012 3456">
+                            <span class="error-message" id="cardNumberError"></span>
+                            <div class="card-brands" id="cardBrands">
+                                <span class="card-brand">💳 Visa</span>
+                                <span class="card-brand">💳 Mastercard</span>
+                                <span class="card-brand">💳 Amex</span>
+                                <span class="card-brand">💳 RuPay</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="cardName">Cardholder Name *</label>
+                            <input type="text" id="cardName" class="form-control" placeholder="John Doe">
+                            <span class="error-message" id="cardNameError"></span>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="cardExpiry">Expiry Date *</label>
+                                <input type="text" id="cardExpiry" class="form-control" placeholder="MM/YY" maxlength="5">
+                                <span class="error-message" id="cardExpiryError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="cardCVV">CVV *</label>
+                                <input type="text" id="cardCVV" class="form-control" placeholder="123" maxlength="4">
+                                <span class="error-message" id="cardCVVError"></span>
+                            </div>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="saveCard">
+                            <label for="saveCard">Save card for future purchases (Secure &amp; Encrypted)</label>
+                        </div>
+                    </div>
+
+                    <!-- UPI Payment Form -->
+                    <div class="payment-form-content" id="upiPaymentForm" style="display: none;">
+                        <h3 class="form-subtitle">UPI Payment</h3>
+                        <div class="form-group">
+                            <label class="form-label" for="upiId">UPI ID *</label>
+                            <input type="text" id="upiId" class="form-control" placeholder="yourname@upi">
+                            <span class="error-message" id="upiIdError"></span>
+                        </div>
+                        <button type="button" class="btn btn--secondary" onclick="verifyUPI()">Verify UPI ID</button>
+                        <div class="upi-apps">
+                            <p class="small-text">Popular UPI Apps:</p>
+                            <div class="app-icons">
+                                <span class="app-icon">📱 Google Pay</span>
+                                <span class="app-icon">📱 PhonePe</span>
+                                <span class="app-icon">📱 Paytm</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Net Banking Form -->
+                    <div class="payment-form-content" id="netbankingPaymentForm" style="display: none;">
+                        <h3 class="form-subtitle">Net Banking</h3>
+                        <div class="form-group">
+                            <label class="form-label" for="bankSelect">Select Your Bank *</label>
+                            <select id="bankSelect" class="form-control">
+                                <option value="">Choose your bank</option>
+                            </select>
+                            <span class="error-message" id="bankSelectError"></span>
+                        </div>
+                    </div>
+
+                    <!-- Wallet Payment Form -->
+                    <div class="payment-form-content" id="walletPaymentForm" style="display: none;">
+                        <h3 class="form-subtitle">Digital Wallet</h3>
+                        <div class="wallet-options" id="walletOptions">
+                            <!-- Wallet options will be dynamically inserted -->
+                        </div>
+                        <div class="form-group" style="margin-top: 20px;">
+                            <label class="form-label" for="walletPhone">Phone Number *</label>
+                            <input type="tel" id="walletPhone" class="form-control" placeholder="+91 XXXXX XXXXX">
+                            <span class="error-message" id="walletPhoneError"></span>
+                        </div>
+                    </div>
+
+                    <!-- COD Form -->
+                    <div class="payment-form-content" id="codPaymentForm" style="display: none;">
+                        <h3 class="form-subtitle">Cash on Delivery</h3>
+                        <div class="cod-info">
+                            <p>✓ Pay when you receive your order</p>
+                            <p>✓ Additional charges: ₹40</p>
+                            <p>✓ Please keep exact change ready</p>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="codPhone">Contact Number *</label>
+                            <input type="tel" id="codPhone" class="form-control" placeholder="+91 XXXXX XXXXX">
+                            <span class="error-message" id="codPhoneError"></span>
+                        </div>
+                    </div>
+
+                    <!-- Security Badges -->
+                    <div class="security-badges">
+                        <div class="badge-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+                            </svg>
+                            <div>
+                                <strong>Secure Payment</strong>
+                                <p>256-bit SSL Encryption</p>
+                            </div>
+                        </div>
+                        <div class="badge-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+                            </svg>
+                            <div>
+                                <strong>PCI DSS Compliant</strong>
+                                <p>Industry standard security</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Actions -->
+                    <div class="form-actions">
+                        <button type="button" class="btn btn--secondary" onclick="backToCheckout()">← Back to Checkout</button>
+                        <button type="button" class="btn btn--primary btn--lg" id="payNowBtn" onclick="processPayment()" disabled>Pay Now →</button>
+                    </div>
+                    <p class="terms-text">
+                        By placing this order, you agree to our <a href="#" target="_blank">Terms &amp; Conditions</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="checkout-summary-column">
+                <div class="order-summary sticky-summary">
+                    <h3>Order Summary</h3>
+                    <div class="shipping-info">
+                        <p><strong>Shipping to:</strong></p>
+                        <p class="small-text" id="paymentShippingAddress">--</p>
+                        <button type="button" class="btn-link" onclick="backToCheckout()">Edit</button>
+                    </div>
+                    <div class="shipping-info">
+                        <p><strong>Shipping method:</strong></p>
+                        <p class="small-text" id="paymentShippingMethod">--</p>
+                    </div>
+                    <div class="summary-items collapsed" id="paymentSummaryItems">
+                        <!-- Cart items -->
+                    </div>
+                    <div class="summary-totals">
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="paymentSubtotal">₹0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span id="paymentShipping">₹0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax (10%):</span>
+                            <span id="paymentTax">₹0.00</span>
+                        </div>
+                        <div class="summary-row" id="paymentDiscountRow" style="display: none;">
+                            <span>Discount:</span>
+                            <span id="paymentDiscount" style="color: var(--color-success);">-₹0.00</span>
+                        </div>
+                        <div class="summary-row summary-total">
+                            <span>Total:</span>
+                            <span id="paymentTotal">₹0.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Page -->
+    <div class="confirmation-page" id="confirmationPage">
+        <header class="minimal-header">
+            <div class="minimal-header-container">
+                <div class="logo">
+                    <h1>HOODIFY</h1>
+                </div>
+            </div>
+        </header>
+
+        <div class="confirmation-content">
+            <div class="success-animation">
+                <svg class="checkmark" viewBox="0 0 52 52">
+                    <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                    <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                </svg>
+            </div>
+            <h1 class="confirmation-title">Order Confirmed!</h1>
+            <p class="confirmation-subtitle">Thank you for your purchase</p>
+            
+            <div class="order-details">
+                <div class="detail-box">
+                    <p class="detail-label">Order Number</p>
+                    <p class="detail-value" id="orderNumber">--</p>
+                </div>
+                <div class="detail-box">
+                    <p class="detail-label">Expected Delivery</p>
+                    <p class="detail-value" id="deliveryDate">--</p>
+                </div>
+            </div>
+
+            <div class="confirmation-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-items" id="confirmationSummaryItems">
+                    <!-- Order items -->
+                </div>
+                <div class="summary-section">
+                    <h4>Shipping Address</h4>
+                    <p id="confirmationAddress" class="small-text">--</p>
+                </div>
+                <div class="summary-section">
+                    <h4>Payment Method</h4>
+                    <p id="confirmationPayment" class="small-text">--</p>
+                </div>
+                <div class="summary-totals">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="confirmationSubtotal">₹0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping:</span>
+                        <span id="confirmationShipping">₹0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax:</span>
+                        <span id="confirmationTax">₹0.00</span>
+                    </div>
+                    <div class="summary-row summary-total">
+                        <span>Total Paid:</span>
+                        <span id="confirmationTotal">₹0.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="confirmation-actions">
+                <button class="btn btn--primary btn--lg" onclick="continueShopping()">Continue Shopping</button>
+                <button class="btn btn--secondary btn--lg" onclick="viewOrderDetails()">View Order Details</button>
+            </div>
+
+            <p class="email-confirmation">
+                ✉️ A confirmation email has been sent to your email address
+            </p>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <div class="spinner"></div>
+            <p id="loadingText">Processing payment...</p>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Panel -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <div class="cart-empty" id="cartEmpty">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <p>Your cart is empty</p>
+                <button class="btn btn--secondary" onclick="closeCart()">Continue Shopping</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be dynamically inserted here -->
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping:</span>
+                    <span id="cartShipping">$0.00</span>
+                </div>
+                <div class="summary-row summary-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <div class="free-shipping-banner" id="freeShippingBanner" style="display: none;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span>Free Shipping Applied!</span>
+                </div>
+            </div>
+            <button class="btn btn--primary btn--full-width" onclick="checkout()">Checkout</button>
+            <button class="btn btn--secondary btn--full-width" onclick="closeCart()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+        <span id="toastMessage">Item added to cart!</span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
